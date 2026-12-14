@@ -7,7 +7,30 @@
     <title>Library</title>
   </head>
   <body>
+    <dialog>
+      <form>
+        <label for="title">
+          <input type="text" id="title" placeholder="Enter Book's Title" />
+        </label>
+        <label for="author">
+          <input type="text" id="author" placeholder="Enter Book's Author" />
+        </label>
+        <label for="pagesNumber">
+          <input
+            type="number"
+            id="pagesNumber"
+            placeholder="Enter Book's Page NUmber"
+          />
+        </label>
+        <input type="radio" id="read-yes" name="readStatus" value="read" />
+        <label for="read-yes">Read</label>
+        <input type="radio" id="read-no" name="readStatus" value="unread" />
+        <label for="read-no">Not read yet</label>
+        <button class="submit">Submit</button>
+      </form>
+    </dialog>
     <div class="container"></div>
+    <button class="newBook">New Book</button>
     <script src="main.js"></script>
   </body>
 </html>

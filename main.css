@@ -11,6 +11,14 @@
   padding: 20px;
   background-color: rgb(163, 82, 24);
 }
+dialog {
+  padding: 20px;
+}
+input {
+  padding: 15px;
+
+  border-radius: 6px;
+}
 .container > div {
   background-color: cadetblue;
   padding: 20px;
@@ -20,4 +28,22 @@
   text-align: center;
   text-transform: capitalize;
   letter-spacing: 3px;
+}
+button {
+  padding: 10px 20px;
+  font-size: 20px;
+  cursor: pointer;
+  background-color: #ac0726;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+button.remove {
+  display: block;
+  margin: 0 auto;
+}
+button.newBook {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
 }
